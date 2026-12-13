@@ -6,7 +6,7 @@ A coursework implementation of a distributed voting workflow with a web interfac
 
 ## System components
 
-The project notes describe a central RMI server, multicast voting-table servers, terminals, and an administration console. The central server coordinates departments; multicast addresses distinguish the voting tables.
+The project includes a primary and backup RMI server, multicast voting-table servers, terminals, and an administration console. The central RMI server coordinates departments; multicast addresses distinguish voting tables. The available notes do not specify replication or automatic failover between the RMI servers.
 
 ## Start-up notes
 
