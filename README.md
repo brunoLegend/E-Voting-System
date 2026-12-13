@@ -1,5 +1,7 @@
 # E-Voting System
 
+![E-voting system component flow](voting-system-flow.svg)
+
 A coursework implementation of a distributed voting workflow with a web interface. The project materials are in `SD META2/`.
 
 ## System components
