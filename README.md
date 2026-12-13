@@ -1,15 +1,17 @@
 # E-Voting System
 
-A web-based electronic voting system project with an integrated web interface. The implementation and project material are in `SD META2/`.
+A coursework implementation of a distributed voting workflow with a web interface. The project materials are in `SD META2/`.
 
-## Repository contents
+## System components
 
-- `SD META2/` — project files and its included project notes
+The project notes describe a central RMI server, multicast voting-table servers, terminals, and an administration console. The central server coordinates departments; multicast addresses distinguish the voting tables.
 
-## Getting started
+## Start-up notes
 
-Review the README inside `SD META2/` for the project-specific setup and execution instructions. This top-level page intentionally avoids assuming a framework or deployment process not specified in the repository.
+The project notes specify starting the central server before Tomcat for the milestone workflow. Follow the instructions in `SD META2/README.txt` and inspect the source before running the application.
 
-## Status
+> Security note: this is an academic prototype. Do not use it for real elections. Review the source configuration and replace any hard-coded credentials before running it outside a disposable local environment.
 
-Academic project exploring an electronic voting workflow. It is a learning project and should not be used for real elections.
+## Takeaway
+
+The project illustrates a trade-off in distributed systems: RMI provides a central coordination point, while multicast can deliver table-specific updates to several terminals. That topology also makes reliable startup, address configuration, authentication, and failure handling important parts of the design.
